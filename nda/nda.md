@@ -1,47 +1,44 @@
-# NDA Acknowledgment (OIL)
+# Non-disclosure agreement (NDA)
 
-## Overview
+Everyone who works with Oasys Innovation Lab (OIL) agrees to this before they're given access: staff, contractors and partners, whatever their role.
 
-All members, contributors, and collaborators of Oasys Innovation Lab (OIL) must acknowledge and agree to this Non-Disclosure Agreement before gaining access to any OIL repositories or resources.
+## What it covers
 
-## Terms
+**Lab information** is anything you see, receive or create through your OIL account or the lab's GitHub organization, unless the lab has made it public. That includes:
 
-By contributing to OIL repositories, you acknowledge and agree that:
+- code, documentation, designs, plans and runbooks
+- the lab's sites and what's in them: contract data and dashboards, proposals and RFP responses, the roadmap, and what you discuss with the lab's AI tools
+- client and contract information, such as data a client shares with the lab
+- how the lab's systems, networks, accounts and cloud are set up, and any password, key or code that opens them
 
-1. **All work is Internal Use Only** unless explicitly approved for external release
-2. **Confidential Information** includes all code, documentation, data, designs, processes, and communications within OIL repositories
-3. **No Unauthorized Disclosure** - You will not share, publish, or disclose any OIL work outside the organization without written authorization
-4. **No Personal Copies** - You will not fork private repositories to personal accounts or copy code to unauthorized locations
-5. **Immediate Effect** - This agreement takes effect immediately upon acknowledgment and continues indefinitely
-6. **Breach Consequences** - Violation of this NDA may result in:
-   - Immediate revocation of all access
-   - Disciplinary action up to and including termination
-   - Legal action for damages
+## What you agree to
 
-## External Release Process
+1. **Lab information stays inside the lab.** You don't share, publish or disclose it outside the lab without written approval.
+2. **Only the lab's own tools and places.** You don't fork lab repositories to a personal account, or copy lab code or data to personal devices, accounts or storage except as your work needs and the lab allows. Putting lab information into an AI tool the lab hasn't approved counts as disclosing it: see the [AI use policy](https://github.com/OasysInnovationLab/lab-handbook/blob/main/policies/ai-containment.md).
+3. **Client and contract terms apply too.** If a contract you work on has stricter rules about its information, you follow them as well.
+4. **Report mistakes straight away.** If lab information goes somewhere it shouldn't, by accident or otherwise, email lab support at [oasysinnovationlab@oasysic.com](mailto:oasysinnovationlab@oasysic.com) the same day.
+5. **When you leave, hand it back.** On your last day you push your work to the lab's systems and delete lab code and data from your own devices and accounts.
+6. **It lasts beyond your access.** This agreement starts when you acknowledge it and continues after your access ends.
 
-If you believe work should be released externally (open source, publication, etc.):
+If you're a contractor or partner, this applies alongside the confidentiality terms of your own contract with the lab.
 
-1. Submit a formal release request to OIL leadership
-2. Include justification and business case
-3. Await written approval before any disclosure
-4. Follow any conditions specified in the approval
+## If it's broken
 
-## Acknowledgment
+Breaking this agreement can mean:
 
-You acknowledge this NDA by:
+- losing all access to the lab, straight away
+- disciplinary action, up to ending your employment or contract
+- legal action for damages
 
-- ✅ Checking the NDA acknowledgment box in your [Access Request](https://github.com/OasysInnovationLab/.github/issues/new?template=access-request.yml)
-- ✅ Understanding that your access will be revoked if you violate these terms
-- ✅ Agreeing to report any inadvertent disclosures immediately to oasysinnovationlab@oasysic.com
+## Releasing lab work
 
-## Questions?
+To release anything outside the lab, such as open source, a publication or a demo for someone outside it, email lab support with what you'd like to release and why. Nothing goes out until you have written approval, and you follow any conditions it sets.
 
-Contact:
-- **Legal/Compliance:** oasysinnovationlab@oasysic.com
-- **Security:** oasysinnovationlab@oasysic.com
-- **Your Manager** or Project Lead
+## How you acknowledge it
 
----
+- **If you use GitHub:** tick the NDA box on the [access request form](https://github.com/OasysInnovationLab/.github/issues/new?template=access-request.yml).
+- **If you don't:** email lab support at [oasysinnovationlab@oasysic.com](mailto:oasysinnovationlab@oasysic.com?subject=NDA%20acknowledgment) saying *I've read and agree to the OIL NDA*.
 
-**Effective Date:** Upon access request submission
+## Questions
+
+Email lab support at [oasysinnovationlab@oasysic.com](mailto:oasysinnovationlab@oasysic.com), for questions about this agreement or to report a security problem.
